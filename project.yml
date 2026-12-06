@@ -1,0 +1,33 @@
+name: ReflexCameraValidator
+options:
+  bundleIdPrefix: com.reflexbiosignals.validation
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    SWIFT_VERSION: "5.9"
+    SWIFT_STRICT_CONCURRENCY: minimal
+packages:
+  ReflexValidationCore:
+    path: .
+targets:
+  ReflexCameraValidator:
+    type: application
+    platform: iOS
+    sources:
+      - path: iOSApp
+    dependencies:
+      - package: ReflexValidationCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.reflexbiosignals.validation.camera
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: "Capture optical pulse intensity from a fingertip for research signal validation; no video is saved."
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  ReflexCameraValidator:
+    build:
+      targets:
+        ReflexCameraValidator: all
+    run:
+      # Record with optimised code: the per-pixel ROI loop can drop frames in Debug builds.
+      config: Release

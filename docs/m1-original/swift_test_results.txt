@@ -1,0 +1,40 @@
+Test Suite 'All tests' started at 2026-10-25 05:39:06.558
+Test Suite 'debug.xctest' started at 2026-10-25 05:39:06.560
+Test Suite 'BeatMatcherGoldenTests' started at 2026-10-25 05:39:06.560
+Test Case 'BeatMatcherGoldenTests.testGoldenVectors' started at 2026-10-25 05:39:06.560
+Test Case 'BeatMatcherGoldenTests.testGoldenVectors' passed (0.41 seconds)
+Test Case 'BeatMatcherGoldenTests.testInvalidInputThrows' started at 2026-10-25 05:39:06.970
+Test Case 'BeatMatcherGoldenTests.testInvalidInputThrows' passed (0.0 seconds)
+Test Case 'BeatMatcherGoldenTests.testReportIsCodable' started at 2026-10-25 05:39:06.970
+Test Case 'BeatMatcherGoldenTests.testReportIsCodable' passed (0.007 seconds)
+Test Case 'BeatMatcherGoldenTests.testToleranceSensitivityTable' started at 2026-10-25 05:39:06.977
+Test Case 'BeatMatcherGoldenTests.testToleranceSensitivityTable' passed (0.062 seconds)
+Test Suite 'BeatMatcherGoldenTests' passed at 2026-10-25 05:39:07.039
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.479 (0.479) seconds
+Test Suite 'SessionContractTests' started at 2026-10-25 05:39:07.039
+Test Case 'SessionContractTests.testLostFrameGapIsReportedWithoutRepair' started at 2026-10-25 05:39:07.039
+Test Case 'SessionContractTests.testLostFrameGapIsReportedWithoutRepair' passed (0.001 seconds)
+Test Case 'SessionContractTests.testNeverInventVendorRRBeatTimestamps' started at 2026-10-25 05:39:07.040
+Test Case 'SessionContractTests.testNeverInventVendorRRBeatTimestamps' passed (0.004 seconds)
+Test Case 'SessionContractTests.testOutOfOrderFramesRejected' started at 2026-10-25 05:39:07.044
+Test Case 'SessionContractTests.testOutOfOrderFramesRejected' passed (0.0 seconds)
+Test Case 'SessionContractTests.testRejectNanAndBadOpticalFractions' started at 2026-10-25 05:39:07.044
+Test Case 'SessionContractTests.testRejectNanAndBadOpticalFractions' passed (0.0 seconds)
+Test Case 'SessionContractTests.testRoundTripAllFrameTimestampsAndChannels' started at 2026-10-25 05:39:07.045
+Test Case 'SessionContractTests.testRoundTripAllFrameTimestampsAndChannels' passed (0.002 seconds)
+Test Case 'SessionContractTests.testSessionRejectsUnknownSource' started at 2026-10-25 05:39:07.047
+Test Case 'SessionContractTests.testSessionRejectsUnknownSource' passed (0.0 seconds)
+Test Case 'SessionContractTests.testVariableFrameTimingRetainedWithoutInterpolation' started at 2026-10-25 05:39:07.047
+Test Case 'SessionContractTests.testVariableFrameTimingRetainedWithoutInterpolation' passed (0.002 seconds)
+Test Case 'SessionContractTests.testVendorTimingCountMismatchRejected' started at 2026-10-25 05:39:07.049
+Test Case 'SessionContractTests.testVendorTimingCountMismatchRejected' passed (0.001 seconds)
+Test Suite 'SessionContractTests' passed at 2026-10-25 05:39:07.050
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.01 (0.01) seconds
+Test Suite 'debug.xctest' passed at 2026-10-25 05:39:07.050
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.49 (0.49) seconds
+Test Suite 'All tests' passed at 2026-10-25 05:39:07.050
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.49 (0.49) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

@@ -1,0 +1,386 @@
+[
+ {
+  "fps": 30,
+  "snr": 5,
+  "method": "foot_tangent",
+  "sd_ms": 19.0,
+  "robust_sd_ms": 18.39,
+  "ibi_sd_ms": 27.01
+ },
+ {
+  "fps": 30,
+  "snr": 5,
+  "method": "maxslope",
+  "sd_ms": 23.13,
+  "robust_sd_ms": 20.78,
+  "ibi_sd_ms": 32.6
+ },
+ {
+  "fps": 30,
+  "snr": 5,
+  "method": "peak_parabola",
+  "sd_ms": 21.5,
+  "robust_sd_ms": 17.42,
+  "ibi_sd_ms": 30.36
+ },
+ {
+  "fps": 30,
+  "snr": 5,
+  "method": "peak_spline",
+  "sd_ms": 23.66,
+  "robust_sd_ms": 19.06,
+  "ibi_sd_ms": 33.75
+ },
+ {
+  "fps": 30,
+  "snr": 10,
+  "method": "foot_tangent",
+  "sd_ms": 10.27,
+  "robust_sd_ms": 9.89,
+  "ibi_sd_ms": 14.43
+ },
+ {
+  "fps": 30,
+  "snr": 10,
+  "method": "maxslope",
+  "sd_ms": 10.49,
+  "robust_sd_ms": 9.36,
+  "ibi_sd_ms": 15.08
+ },
+ {
+  "fps": 30,
+  "snr": 10,
+  "method": "peak_parabola",
+  "sd_ms": 9.23,
+  "robust_sd_ms": 8.48,
+  "ibi_sd_ms": 13.22
+ },
+ {
+  "fps": 30,
+  "snr": 10,
+  "method": "peak_spline",
+  "sd_ms": 10.13,
+  "robust_sd_ms": 9.25,
+  "ibi_sd_ms": 14.58
+ },
+ {
+  "fps": 30,
+  "snr": 20,
+  "method": "foot_tangent",
+  "sd_ms": 5.24,
+  "robust_sd_ms": 5.41,
+  "ibi_sd_ms": 7.51
+ },
+ {
+  "fps": 30,
+  "snr": 20,
+  "method": "maxslope",
+  "sd_ms": 5.09,
+  "robust_sd_ms": 5.02,
+  "ibi_sd_ms": 7.23
+ },
+ {
+  "fps": 30,
+  "snr": 20,
+  "method": "peak_parabola",
+  "sd_ms": 4.62,
+  "robust_sd_ms": 4.6,
+  "ibi_sd_ms": 6.34
+ },
+ {
+  "fps": 30,
+  "snr": 20,
+  "method": "peak_spline",
+  "sd_ms": 5.0,
+  "robust_sd_ms": 5.05,
+  "ibi_sd_ms": 6.91
+ },
+ {
+  "fps": 60,
+  "snr": 5,
+  "method": "foot_tangent",
+  "sd_ms": 13.63,
+  "robust_sd_ms": 12.67,
+  "ibi_sd_ms": 19.19
+ },
+ {
+  "fps": 60,
+  "snr": 5,
+  "method": "maxslope",
+  "sd_ms": 15.07,
+  "robust_sd_ms": 12.83,
+  "ibi_sd_ms": 21.44
+ },
+ {
+  "fps": 60,
+  "snr": 5,
+  "method": "peak_parabola",
+  "sd_ms": 14.31,
+  "robust_sd_ms": 12.93,
+  "ibi_sd_ms": 20.72
+ },
+ {
+  "fps": 60,
+  "snr": 5,
+  "method": "peak_spline",
+  "sd_ms": 14.75,
+  "robust_sd_ms": 13.3,
+  "ibi_sd_ms": 21.37
+ },
+ {
+  "fps": 60,
+  "snr": 10,
+  "method": "foot_tangent",
+  "sd_ms": 7.17,
+  "robust_sd_ms": 7.28,
+  "ibi_sd_ms": 10.04
+ },
+ {
+  "fps": 60,
+  "snr": 10,
+  "method": "maxslope",
+  "sd_ms": 7.37,
+  "robust_sd_ms": 7.23,
+  "ibi_sd_ms": 10.33
+ },
+ {
+  "fps": 60,
+  "snr": 10,
+  "method": "peak_parabola",
+  "sd_ms": 6.91,
+  "robust_sd_ms": 6.95,
+  "ibi_sd_ms": 9.82
+ },
+ {
+  "fps": 60,
+  "snr": 10,
+  "method": "peak_spline",
+  "sd_ms": 7.14,
+  "robust_sd_ms": 7.24,
+  "ibi_sd_ms": 10.17
+ },
+ {
+  "fps": 60,
+  "snr": 20,
+  "method": "foot_tangent",
+  "sd_ms": 3.65,
+  "robust_sd_ms": 3.54,
+  "ibi_sd_ms": 5.03
+ },
+ {
+  "fps": 60,
+  "snr": 20,
+  "method": "maxslope",
+  "sd_ms": 3.87,
+  "robust_sd_ms": 3.71,
+  "ibi_sd_ms": 5.5
+ },
+ {
+  "fps": 60,
+  "snr": 20,
+  "method": "peak_parabola",
+  "sd_ms": 3.44,
+  "robust_sd_ms": 3.34,
+  "ibi_sd_ms": 4.79
+ },
+ {
+  "fps": 60,
+  "snr": 20,
+  "method": "peak_spline",
+  "sd_ms": 3.52,
+  "robust_sd_ms": 3.49,
+  "ibi_sd_ms": 4.9
+ },
+ {
+  "fps": 120,
+  "snr": 5,
+  "method": "foot_tangent",
+  "sd_ms": 9.98,
+  "robust_sd_ms": 9.34,
+  "ibi_sd_ms": 13.95
+ },
+ {
+  "fps": 120,
+  "snr": 5,
+  "method": "maxslope",
+  "sd_ms": 11.23,
+  "robust_sd_ms": 10.45,
+  "ibi_sd_ms": 15.69
+ },
+ {
+  "fps": 120,
+  "snr": 5,
+  "method": "peak_parabola",
+  "sd_ms": 10.92,
+  "robust_sd_ms": 10.11,
+  "ibi_sd_ms": 15.26
+ },
+ {
+  "fps": 120,
+  "snr": 5,
+  "method": "peak_spline",
+  "sd_ms": 11.04,
+  "robust_sd_ms": 10.21,
+  "ibi_sd_ms": 15.41
+ },
+ {
+  "fps": 120,
+  "snr": 10,
+  "method": "foot_tangent",
+  "sd_ms": 5.1,
+  "robust_sd_ms": 4.75,
+  "ibi_sd_ms": 7.03
+ },
+ {
+  "fps": 120,
+  "snr": 10,
+  "method": "maxslope",
+  "sd_ms": 6.47,
+  "robust_sd_ms": 6.8,
+  "ibi_sd_ms": 9.0
+ },
+ {
+  "fps": 120,
+  "snr": 10,
+  "method": "peak_parabola",
+  "sd_ms": 4.88,
+  "robust_sd_ms": 4.73,
+  "ibi_sd_ms": 7.12
+ },
+ {
+  "fps": 120,
+  "snr": 10,
+  "method": "peak_spline",
+  "sd_ms": 4.93,
+  "robust_sd_ms": 4.82,
+  "ibi_sd_ms": 7.17
+ },
+ {
+  "fps": 120,
+  "snr": 20,
+  "method": "foot_tangent",
+  "sd_ms": 2.59,
+  "robust_sd_ms": 2.5,
+  "ibi_sd_ms": 3.72
+ },
+ {
+  "fps": 120,
+  "snr": 20,
+  "method": "maxslope",
+  "sd_ms": 4.97,
+  "robust_sd_ms": 5.1,
+  "ibi_sd_ms": 7.03
+ },
+ {
+  "fps": 120,
+  "snr": 20,
+  "method": "peak_parabola",
+  "sd_ms": 2.45,
+  "robust_sd_ms": 2.5,
+  "ibi_sd_ms": 3.5
+ },
+ {
+  "fps": 120,
+  "snr": 20,
+  "method": "peak_spline",
+  "sd_ms": 2.47,
+  "robust_sd_ms": 2.52,
+  "ibi_sd_ms": 3.54
+ },
+ {
+  "fps": 240,
+  "snr": 5,
+  "method": "foot_tangent",
+  "sd_ms": 7.19,
+  "robust_sd_ms": 7.08,
+  "ibi_sd_ms": 10.08
+ },
+ {
+  "fps": 240,
+  "snr": 5,
+  "method": "maxslope",
+  "sd_ms": 9.07,
+  "robust_sd_ms": 9.05,
+  "ibi_sd_ms": 13.11
+ },
+ {
+  "fps": 240,
+  "snr": 5,
+  "method": "peak_parabola",
+  "sd_ms": 7.09,
+  "robust_sd_ms": 6.81,
+  "ibi_sd_ms": 10.2
+ },
+ {
+  "fps": 240,
+  "snr": 5,
+  "method": "peak_spline",
+  "sd_ms": 7.1,
+  "robust_sd_ms": 6.75,
+  "ibi_sd_ms": 10.22
+ },
+ {
+  "fps": 240,
+  "snr": 10,
+  "method": "foot_tangent",
+  "sd_ms": 3.57,
+  "robust_sd_ms": 3.35,
+  "ibi_sd_ms": 5.02
+ },
+ {
+  "fps": 240,
+  "snr": 10,
+  "method": "maxslope",
+  "sd_ms": 6.18,
+  "robust_sd_ms": 6.22,
+  "ibi_sd_ms": 8.73
+ },
+ {
+  "fps": 240,
+  "snr": 10,
+  "method": "peak_parabola",
+  "sd_ms": 3.54,
+  "robust_sd_ms": 3.72,
+  "ibi_sd_ms": 4.88
+ },
+ {
+  "fps": 240,
+  "snr": 10,
+  "method": "peak_spline",
+  "sd_ms": 3.54,
+  "robust_sd_ms": 3.72,
+  "ibi_sd_ms": 4.89
+ },
+ {
+  "fps": 240,
+  "snr": 20,
+  "method": "foot_tangent",
+  "sd_ms": 2.05,
+  "robust_sd_ms": 2.11,
+  "ibi_sd_ms": 2.92
+ },
+ {
+  "fps": 240,
+  "snr": 20,
+  "method": "maxslope",
+  "sd_ms": 5.64,
+  "robust_sd_ms": 5.89,
+  "ibi_sd_ms": 7.78
+ },
+ {
+  "fps": 240,
+  "snr": 20,
+  "method": "peak_parabola",
+  "sd_ms": 1.72,
+  "robust_sd_ms": 1.76,
+  "ibi_sd_ms": 2.45
+ },
+ {
+  "fps": 240,
+  "snr": 20,
+  "method": "peak_spline",
+  "sd_ms": 1.73,
+  "robust_sd_ms": 1.76,
+  "ibi_sd_ms": 2.46
+ }
+]

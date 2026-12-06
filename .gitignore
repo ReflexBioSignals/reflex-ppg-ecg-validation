@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+# research recordings never belong in git
+*.reflexvalidation.json
